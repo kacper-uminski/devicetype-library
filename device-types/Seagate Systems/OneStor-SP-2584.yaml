@@ -1,0 +1,32 @@
+---
+manufacturer: Seagate Systems
+model: OneStor SP-2584
+slug: seagate-onestor-sp-2584
+part_number: 0993817-12
+u_height: 5
+is_full_depth: true
+weight: 135
+weight_unit: kg
+airflow: front-to-rear
+comments: |
+  Position of module bays is given left to right, as seen from the rear.
+  [Datasheet](https://www.seagate.com/files/www-content/product-content/xyratex-branded/storage-application-platforms/en-us/docs/modular-enclosures-sp2584-datasheet.pdf)
+module-bays:
+  - name: FAN-1
+    position: Left
+  - name: FAN-2
+    position: Middle-left
+  - name: FAN-3
+    position: Middle
+  - name: FAN-4
+    position: Middle-right
+  - name: FAN-5
+    position: Right
+  - name: PSU-1
+    position: Left
+  - name: PSU-2
+    position: Right
+  - name: SBB-1
+    position: Left
+  - name: SBB-2
+    position: Right
