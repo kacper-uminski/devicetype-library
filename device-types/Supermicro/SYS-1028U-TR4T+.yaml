@@ -1,0 +1,51 @@
+---
+manufacturer: Supermicro
+model: SYS-1028U-TR4T+
+slug: supermicro-sys-1028u-tr4t-plus
+part_number: SYS-1028U-TR4T+
+u_height: 1
+is_full_depth: true
+airflow: front-to-rear
+weight: 18.6
+weight_unit: kg
+comments: '[Product Page](https://www.supermicro.com/en/products/system/1U/1028/SYS-1028U-TR4T_.php)'
+console-ports:
+  - name: COM1
+    type: de-9
+    description: Rear port
+interfaces:
+  - name: 10Gig-E 1
+    type: 10gbase-t
+  - name: 10Gig-E 2
+    type: 10gbase-t
+  - name: 10Gig-E 3
+    type: 10gbase-t
+  - name: 10Gig-E 4
+    type: 10gbase-t
+  - name: BMC
+    type: 1000base-t
+    mgmt_only: true
+    description: Dedicated IPMI LAN port
+module-bays:
+  - name: CPU 1
+    position: Left
+    description: LGA 2011 Socket
+  - name: CPU 2
+    position: Right
+    description: LGA 2011 Socket
+  - name: PCIe-1
+    position: PCIe-1
+    description: PCIe 3.0 x8 (Low-profile, Internal)
+  - name: PCIe-2
+    position: PCIe-2
+    description: PCIe 3.0 x8 (Low-profile)
+  - name: PCIe-3
+    position: PCIe-3
+    description: PCIe 3.0 x16 (Full-height, 10.5" L)
+  - name: PCIe-4
+    position: PCIe-4
+    description: PCIe 3.0 x16 (Full-height, 10.5" L)
+  - name: PSU1
+    position: PSU1
+  - name: PSU2
+    position: PSU2
