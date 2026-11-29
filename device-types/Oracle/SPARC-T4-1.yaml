@@ -1,0 +1,59 @@
+---
+manufacturer: Oracle
+model: SPARC T4-1
+slug: oracle-sparc-t4-1
+u_height: 2
+is_full_depth: true
+weight: 27.2
+weight_unit: kg
+airflow: front-to-rear
+front_image: true
+rear_image: true
+comments: |
+  [Data sheet](https://www.oracle.com/technetwork/server-storage/sun-sparc-enterprise/documentation/o11-090-sparc-t4-arch-496245.pdf)
+
+console-ports:
+  - name: SER MGT
+    type: rj-45
+
+power-ports:
+  - name: PS0
+    type: iec-60320-c14
+    maximum_draw: 1200
+  - name: PS1
+    type: iec-60320-c14
+    maximum_draw: 1200
+
+interfaces:
+  - name: NET0
+    type: 1000base-t
+  - name: NET1
+    type: 1000base-t
+  - name: NET2
+    type: 1000base-t
+  - name: NET3
+    type: 1000base-t
+  - name: NET-MGT
+    type: 100base-tx
+    mgmt_only: true
+    description: Dedicated ILOM port
+
+module-bays:
+  - name: PCIe0
+    position: PCIe0
+    description: PCIe 2.0 x4 Low-Profile or XAUI
+  - name: PCIe1
+    position: PCIe1
+    description: PCIe 2.0 x8 Low-Profile
+  - name: PCIe2
+    position: PCIe2
+    description: PCIe 2.0 x8 Low-Profile
+  - name: PCIe3
+    position: PCIe3
+    description: PCIe 2.0 x4 Low-Profile or XAUI
+  - name: PCIe4
+    position: PCIe4
+    description: PCIe 2.0 x8 Low-Profile
+  - name: PCIe5
+    position: PCIe5
+    description: PCIe 2.0 x8 Low-Profile
