@@ -1,0 +1,29 @@
+---
+manufacturer: ASUS
+model: RS720Q-E8-RS12
+slug: asus-rs720q-e8-rs12
+comments: 'Four-slot blade server'
+u_height: 2
+is_full_depth: true
+subdevice_role: parent
+airflow: front-to-rear
+weight: 30.0 # Filled with plades
+weight_unit: kg
+front_image: true
+rear_image: true
+power-ports:
+- name: PSU1
+  type: iec-60320-c14
+  maximum_draw: 1620
+- name: PSU2
+  type: iec-60320-c14
+  maximum_draw: 1620
+device-bays:
+- name: Node 1
+  position: Bottom Right
+- name: Node 2
+  position: Top Right
+- name: Node 3
+  position: Bottom Left
+- name: Node 4
+  position: Top Left

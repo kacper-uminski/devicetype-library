@@ -1,0 +1,24 @@
+---
+manufacturer: ASUS
+model: RS720Q-E8-RS12-Node
+slug: asus-rs720q-e8-rs12-node
+comments: 'Blade for RS720Q-E8-RS12'
+u_height: 0
+weight: 0 # Could not find blade weight on its own
+weight_unit: kg
+is_full_depth: false
+subdevice_role: child
+airflow: front-to-rear
+interfaces:
+- name: MGMT
+  type: 1000base-t
+  mgmt_only: true
+- name: Gig-E 1
+  type: 1000base-t
+- name: Gig-E 2
+  type: 1000base-t
+module-bays:
+- name: PCIe Slot 1
+  description: 'PCIe x16 Half-height'
+- name: PCIe Slot 2
+  description: 'PCIe x8 Proprietary'
