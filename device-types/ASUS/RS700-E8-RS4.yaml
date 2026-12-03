@@ -1,0 +1,44 @@
+---
+manufacturer: ASUS
+model: RS700-E8-RS4
+slug: asus-rs700-e8-rs4
+u_height: 1
+is_full_depth: true
+airflow: front-to-rear
+weight: 11.9
+weight_unit: kg
+front_image: true
+rear_image: true
+comments: |
+  [Manuals](https://www.asus.com/us/supportonly/rs700-e8-rs4/helpdesk_manual/)
+console-ports:
+- name: Rear Serial
+  type: de-9
+interfaces:
+- name: ASMB8-iKVM
+  type: 1000base-t
+  mgmt_only: true
+- name: GigE1
+  type: 1000base-t
+- name: GigE2
+  type: 1000base-t
+power-ports:
+- name: Power 1
+  type: iec-60320-c14
+  maximum_draw: 800
+- name: Power 2
+  type: iec-60320-c14
+  maximum_draw: 800
+module-bays:
+- name: PCIe slot 1
+  position: PCIe1
+  description: PCIe 3.0 x16
+- name: PCIe slot 2
+  position: '2'
+  description: PCIe 3.0 x8
+- name: PCIe slot 3
+  position: '3'
+  description: PCIe 3.0 x8 Proprietary for ASUS PIKE II
+- name: PCIe slot 4
+  position: '4'
+  description: PCIe 3.0 x8 OCP Mezzanine
